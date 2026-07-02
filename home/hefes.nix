@@ -105,6 +105,11 @@
 
   programs.alacritty.enable = true;
 
+  programs.atuin = {
+    enable = true;
+    enableZshIntegration = true;
+  };
+
   programs.bat.enable = true;
   programs.bat.config.theme = "Nord";
   #programs.zsh.shellAliases.cat = "${pkgs.bat}/bin/bat";
