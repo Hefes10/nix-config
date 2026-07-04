@@ -3,6 +3,7 @@
   nixpkgs.config.allowUnfree = true;
   environment.systemPackages = with pkgs; [
     ## En uso
+    aider-chat    # agente de código IA por terminal
     btop          # monitor de procesos
     coreutils
     difftastic    # diff con syntax awareness

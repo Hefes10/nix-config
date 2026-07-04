@@ -115,6 +115,7 @@ in
 
       ## Dev / containers / networking
       "docker-desktop"
+      "lm-studio"          # LLMs locales
       "orbstack"
       "surfshark"          # VPN
       "tailscale-app"
@@ -143,7 +144,6 @@ in
       #"elgato-stream-deck"
       #"farrago"
       #"google-chrome"
-      #"lm-studio"
       #"logitech-options"
       #"loopback"
       #"macwhisper"
