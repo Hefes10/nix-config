@@ -82,6 +82,8 @@
     # (en macOS reciente /run/current-system a veces no se crea)
     profileExtra = ''
       export PATH="/nix/var/nix/profiles/system/sw/bin:/nix/var/nix/profiles/default/bin:$PATH"
+      # Binarios de usuario (hc, herdr-core, aider); al final para no tapar los de Nix
+      export PATH="$PATH:$HOME/.local/bin"
     '';
   };
 
